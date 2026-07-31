@@ -2,6 +2,26 @@
 
 Site completo de companhia aérea com frontend React e backend Node.js.
 
+## Demonstração
+
+![Demonstração do fluxo de compra](docs/demo/greenline-demo.gif)
+
+*Fluxo completo: login → busca de voos → seleção de assento → dados do passageiro → pagamento → reserva confirmada.*
+Versão em vídeo (melhor qualidade): [`docs/demo/greenline-demo.mp4`](docs/demo/greenline-demo.mp4)
+
+### Telas
+
+| | |
+|---|---|
+| ![Home](docs/screenshots/01-home-hero.jpg) | ![Resultados de busca](docs/screenshots/06-resultados-voos.png) |
+| **Home** — busca com autocomplete de aeroportos | **Resultados** — filtros, ordenação e detalhes do voo |
+| ![Mapa de assentos](docs/screenshots/09-mapa-assentos.png) | ![Pagamento](docs/screenshots/11-pagamento.png) |
+| **Assentos** — mapa da aeronave por cabine | **Pagamento** — cartão, PIX, boleto e GreenMiles |
+| ![Confirmação](docs/screenshots/13-confirmacao.png) | ![Minhas viagens](docs/screenshots/15-minhas-viagens.png) |
+| **Confirmação** — cartão de embarque com localizador | **Minhas viagens** — reservas, check-in e cancelamento |
+
+Todas as capturas estão em [`docs/screenshots/`](docs/screenshots/) (desktop e mobile).
+
 ## Stack Tecnológica
 
 | Camada     | Tecnologia                        | Inspiração       |
